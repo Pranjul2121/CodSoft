@@ -26,4 +26,4 @@ During this internship, I worked on implementing logic, problem-solving, and obj
 ## How to Run
 1. Clone this repository:
    ```bash
-   git clone https://github.com/<your-username>/CodSoft-Java-Internship-Tasks.git
+   git clone https://github.com/Pranjul2121/CodSoft.git
